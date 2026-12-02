@@ -8,3 +8,8 @@
 /STT/azure/final
 .DS_Store
 /postprocess/data/
+
+# credentials
+.env
+*-[0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f].json
+*service-account*.json

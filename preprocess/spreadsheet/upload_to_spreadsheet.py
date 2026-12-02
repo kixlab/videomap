@@ -1,8 +1,10 @@
+import os
 import pygsheets
 import pandas as pd
 # authorization
+# Path to your Google service account key, set via the GOOGLE_APPLICATION_CREDENTIALS env var (see .env.example)
 gc = pygsheets.authorize(
-    service_file='./videomap-taxonomy-f38ec095e98c.json')
+    service_file=os.environ['GOOGLE_APPLICATION_CREDENTIALS'])
 
 # Create empty dataframe
 df = pd.DataFrame()

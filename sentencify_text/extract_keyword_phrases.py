@@ -31,7 +31,8 @@ scope = [
     'https://spreadsheets.google.com/feeds',
     'https://www.googleapis.com/auth/drive',
 ]
-json_file_name = 'videomap-taxonomy-f38ec095e98c.json'
+# Path to your Google service account key, set via the GOOGLE_APPLICATION_CREDENTIALS env var (see .env.example)
+json_file_name = os.environ['GOOGLE_APPLICATION_CREDENTIALS']
 
 credentials = ServiceAccountCredentials.from_json_keyfile_name(
     json_file_name, scope)

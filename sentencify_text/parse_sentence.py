@@ -84,7 +84,7 @@ print(sentences)
 #                 'https://www.googleapis.com/auth/drive',
 #             ]
 
-#             json_file_name = 'videomap-taxonomy-f38ec095e98c.json'
+#             json_file_name = os.environ['GOOGLE_APPLICATION_CREDENTIALS']
 
 #             credentials = ServiceAccountCredentials.from_json_keyfile_name(
 #                 json_file_name, scope)
